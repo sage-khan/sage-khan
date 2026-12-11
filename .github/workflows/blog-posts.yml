@@ -11,12 +11,11 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4   
-      - name: Pull in Medium and ORCID posts
+      - name: Pull in Medium posts
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          # ORCID ID and medium ID 
-          feed_list: "https://medium.com/feed/@thesagekhan, https://orcid.org/feed/0009-0001-5084-6122"
+          # Medium handle is sagequest since 5 Dec 2026 (thesagekhan now belongs to another account)
+          feed_list: "https://medium.com/feed/@sagequest"
           max_post_count: 50
           date_format: "mmm d, yyyy"
-          # This template creates the clean, emoji-filled list items
-          template: "<li>$date — $randomEmoji(📝,🔬,📚) <a href='$url'>$title</a></li>"
+          template: "<li><a href='$url'>$title</a> ($date)</li>"
