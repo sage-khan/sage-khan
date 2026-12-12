@@ -495,6 +495,14 @@
 
 ## Projects
 
+**[Farocast](https://github.com/FaroCast/farocast)** | *Founder: Python, FastAPI, Next.js, Electron, SQLite, Ollama, Playwright* | Feb 2026 – Present
+- Founded and built a **local-first publishing desk** for writers who publish across many platforms, released as open source as **Farocast 0.1.0** (Apache 2.0) under the [FaroCast GitHub organization](https://github.com/FaroCast); the project began as CreatorFlow, a multi-service creator-economy platform, and was refocused on one writer's own machine.
+- Kept every piece of writing in a **writer-owned Markdown folder** with a SQLite publishing ledger (versions, platforms, live links, reach), so the archive outlived any single platform.
+- Designed **human-in-the-loop safety by default**: approval required for every post, per-platform daily caps, quiet hours, opt-in automatic checks, and a step-by-step activity log with screenshots for browser runs.
+- Implemented **two-slot model routing** (everyday and strong models) across local servers (Ollama, LM Studio, llama.cpp, vLLM) and hosted providers (OpenAI, Anthropic, Gemini, OpenRouter, Groq), with a badge on every model call showing whether text stayed local; LAN and **Tailscale** model servers counted as local.
+- Published through **official APIs** (Bluesky, Mastodon) and a manual copy-and-open flow elsewhere, with an opt-in, risk-gated **browser mode** that drove the user's own signed-in Chrome through the Playwright MCP extension, never storing passwords or bypassing sign-in.
+- Shipped a **web UI and an Electron desktop window** over one FastAPI server bound to 127.0.0.1, a five-step setup wizard, rule-file linting plus model review of every draft, CI on GitHub Actions with secret scanning, and a 95-second demo video produced end to end from code (Playwright recording, ffmpeg composition).
+
 **Hands-On Blockchain Forensics** | *[EC-Council Learning](https://www.eccouncil.org/)*, Author & Instructor | Jul 2026 – Present
 - Contracted as **Author and Instructor** for a third EC-Council Learning video course, *"Hands-On Blockchain Forensics: Investigating Cryptocurrency Transactions, Smart Contract Exploits, and Decentralized Ledger Evidence Using Open-Source Analysis Frameworks"* (Inhouse Publishing Agreement executed Jul 9, 2026), covering **blockchain forensics**: tracing cryptocurrency transactions, attributing wallets, and investigating smart-contract exploits using open-source tooling.
 - Authored a ~ 4-hour-15-minute, 8-section, 36-video (1 overview + 35 numbered) curriculum spanning **Bitcoin UTXO-model ledger analysis and address-clustering heuristics, Ethereum/EVM event-log and ERC-20 transfer tracing, transaction-graph construction and entity-attribution confidence (NetworkX)**, **smart-contract exploit investigation** (OWASP Smart Contract Top 10 triage, Slither static analysis, a reentrancy/DAO-2016 case-study timeline, proxy-pattern upgrade risk), and **mixer/cross-chain obfuscation tracing** (Tornado Cash OFAC designation and Fifth Circuit precedent, bridge-exploit laundering paths), aligned to **ISO/IEC 27037:2012** and **NIST SP 800-86** digital-evidence standards for DFIR, AML/compliance, and law-enforcement use cases.
@@ -751,6 +759,10 @@
 - **"Best AI CTF Platforms to Practice LLM Security in 2026 (Gandalf, HTB, Crucible and More)"**: A comparative guide to AI capture-the-flag platforms (Gandalf, Hack The Box, Crucible, and others) for hands-on LLM security and AI red-teaming practice. *(link to follow on publication)*
 
 ### Independent Articles | Blogs
+
+**Latest on Medium** (refreshed daily from the [sagequest feed](https://sagequest.medium.com/feed))
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
 
 **[Medium](https://medium.com/@sagequest)** | 2024-Present
 - [**Understanding Recursive Nature of Fractals**](https://sagequest.medium.com/understanding-the-recursive-nature-of-fractals-15c7d0d0d7ca): Explored the mathematical foundations of self-similarity and recursive algorithms, highlighting their applications in procedural generation and computer graphics.
